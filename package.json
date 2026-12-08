@@ -12,7 +12,7 @@
         "@azure/service-bus": "^7.10.0",
         "applicationinsights": "^3.17.1",
         "convert": "^8.2.0",
-        "mongoose": "^9.12.1"
+        "mongoose": "^9.13.2"
     },
     "main": "src/{index.js,functions/*.js}"
 }
